@@ -1,6 +1,6 @@
 [Official release notes](https://github.com/input-output-hk/cardano-node/releases/)
 
-## Upgrade Cardano-Node Version - 1.26.1 (latest)
+## Upgrade Cardano-Node Version - 1.26.1 (old) - Please refer to this [page.](https://github.com/ORO-STAKE-POOL/oro-stake-pool-github.io/wiki/Upgrade-Cardano-Node-Version---1.26.2-(latest))
 
 [![Cardano Stake Pool in AWS](http://www.oroops.com.s3-website-us-east-1.amazonaws.com/assets/images/upgrade_node.png)](https://youtu.be/9Y6ZRZB4s_o)
 
