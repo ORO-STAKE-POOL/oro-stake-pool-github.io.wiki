@@ -9,6 +9,6 @@ Welcome to the oro-stake-pool-github.io wiki!
 ## [How To Build Cardano Stake Pool In AWS](https://github.com/ORO-STAKE-POOL/oro-stake-pool-github.io/wiki/Guide:-How-to-build-Cardano-Node-in-AWS)
 
 ## Upgrade Cardano Node
-* [How to Upgrade Cardano Node Version 1.26.2 (latest)](https://github.com/ORO-STAKE-POOL/oro-stake-pool-github.io/wiki/Upgrade-Cardano-Node-Version---1.26.1)
+* [How to Upgrade Cardano Node Version 1.26.2 (latest)](https://github.com/ORO-STAKE-POOL/oro-stake-pool-github.io/wiki/Upgrade-Cardano-Node-Version---1.26.2-(latest))
 * [How to Upgrade Cardano Node Version 1.26.1 (old)](https://github.com/ORO-STAKE-POOL/oro-stake-pool-github.io/wiki/Upgrade-Cardano-Node-Version---1.26.1)
 
